@@ -1,0 +1,16 @@
+column,meaning,source
+week_ending,Saturday that ends the Sun-Sat epidemiological week,Derived
+cases,"Weekly HFMD cases, southern region (1 week interpolated, see imputed)",MOH via PMC12180618
+cases_reported,"Weekly cases exactly as reported, before imputation",MOH
+imputed,1 = cases value was interpolated (MAR reporting gap),Derived
+threshold,Mean + 2 SD of the previous 52 weeks of cases,Derived
+outbreak,Target: 1 if cases > threshold,Derived
+outbreak_static,"Old Part 13 label (fixed 243.8), for comparison only",Derived
+temp_mean / temp_max,"Weekly average of daily mean / max temperature, deg C","Open-Meteo, Batu Pahat"
+rain_mm / rain_hours,Weekly total rainfall (mm) / hours of rain,"Open-Meteo, Batu Pahat"
+rh_mean,"Weekly average relative humidity, %","Open-Meteo, Batu Pahat"
+school_holiday_share,Share of southern under-5s on school holiday that week (0-1),MOE calendar + DOSM
+school_holiday,1 if school_holiday_share >= 0.5,Derived
+population_0_4_thousands,"Children aged 0-4, Johor + Melaka + N. Sembilan",DOSM
+cases_per_100k_children,"cases / under-5 population x 100,000",Derived
+split,"train = 2009-2017, test = 2018-2019",Derived
